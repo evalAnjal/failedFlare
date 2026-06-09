@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0z2dlCywmMU=",
+  "success": true,
+  "projectFilePath": "/home/flameanjal/Desktop/Portfolio Projects/failedFlare/failedFlare/failedFlare.csproj",
+  "expectedPackageFiles": [
+    "/home/flameanjal/.nuget/packages/system.io.hashing/8.0.0/system.io.hashing.8.0.0.nupkg.sha512",
+    "/home/flameanjal/.nuget/packages/yarp.reverseproxy/2.3.0/yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
